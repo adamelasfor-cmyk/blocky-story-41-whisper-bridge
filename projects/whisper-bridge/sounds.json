@@ -1,0 +1,298 @@
+[
+ {
+  "t": 0,
+  "type": "whoosh"
+ },
+ {
+  "t": 0,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 2.933333333333333,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 4.866666666666666,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 10.2,
+  "type": "pop_b"
+ },
+ {
+  "t": 10.2,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 15.133333333333333,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 16.6,
+  "type": "pop_c"
+ },
+ {
+  "t": 20.066666666666666,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 23.633333333333333,
+  "type": "pop_soft"
+ },
+ {
+  "t": 25.3,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 29.766666666666666,
+  "type": "bell_pop"
+ },
+ {
+  "t": 29.766666666666666,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 34.6,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 36.9,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 39.9,
+  "type": "hit"
+ },
+ {
+  "t": 39.9,
+  "type": "thunder",
+  "gain": -3
+ },
+ {
+  "t": 39.9,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 42.833333333333336,
+  "type": "pop_b"
+ },
+ {
+  "t": 44.766666666666666,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 49.666666666666664,
+  "type": "pop_c"
+ },
+ {
+  "t": 49.666666666666664,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 54.56666666666667,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 56.266666666666666,
+  "type": "pop_soft"
+ },
+ {
+  "t": 59.7,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 62.93333333333333,
+  "type": "bell_pop"
+ },
+ {
+  "t": 64.93333333333334,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 69.7,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 69.7,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 75.03333333333333,
+  "type": "whoosh"
+ },
+ {
+  "t": 75.03333333333333,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 77.1,
+  "type": "hit"
+ },
+ {
+  "t": 77.36666666666666,
+  "type": "click"
+ },
+ {
+  "t": 78.93333333333334,
+  "type": "pop_b"
+ },
+ {
+  "t": 80.06666666666666,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 80.33333333333333,
+  "type": "pop_c"
+ },
+ {
+  "t": 81.7,
+  "type": "whoosh"
+ },
+ {
+  "t": 81.7,
+  "type": "riser_burst",
+  "gain": 2
+ },
+ {
+  "t": 83.33333333333333,
+  "type": "pop_soft"
+ },
+ {
+  "t": 85.23333333333333,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 88.23333333333333,
+  "type": "crowd_cheer",
+  "dur": 1.8666666666666667,
+  "gain": -2
+ },
+ {
+  "t": 90.1,
+  "type": "bell_pop"
+ },
+ {
+  "t": 90.1,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 90.1,
+  "type": "crowd_cheer",
+  "dur": 1.5,
+  "gain": -2
+ },
+ {
+  "t": 91.6,
+  "type": "crowd_cheer",
+  "dur": 1.8333333333333333,
+  "gain": -2
+ },
+ {
+  "t": 93.43333333333334,
+  "type": "crowd_cheer",
+  "dur": 1.5333333333333334,
+  "gain": -2
+ },
+ {
+  "t": 94.96666666666667,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 94.96666666666667,
+  "type": "crowd_cheer",
+  "dur": 1.4666666666666666,
+  "gain": -2
+ },
+ {
+  "t": 96.43333333333334,
+  "type": "pop_soft_in"
+ },
+ {
+  "t": 96.43333333333334,
+  "type": "crowd_cheer",
+  "dur": 1.8666666666666667,
+  "gain": -2
+ },
+ {
+  "t": 98.3,
+  "type": "crowd_cheer",
+  "dur": 2,
+  "gain": -2
+ },
+ {
+  "t": 100.3,
+  "type": "whoosh_quick"
+ },
+ {
+  "t": 100.3,
+  "type": "crowd_cheer",
+  "dur": 1.4666666666666666,
+  "gain": -2
+ },
+ {
+  "t": 101.76666666666667,
+  "type": "crowd_cheer",
+  "dur": 2.1333333333333333,
+  "gain": -2
+ },
+ {
+  "t": 103.9,
+  "type": "pop_b"
+ },
+ {
+  "t": 103.9,
+  "type": "crowd_cheer",
+  "dur": 1.5333333333333334,
+  "gain": -2
+ },
+ {
+  "t": 105.43333333333334,
+  "type": "whoosh_air"
+ },
+ {
+  "t": 105.43333333333334,
+  "type": "crowd_cheer",
+  "dur": 1.4333333333333333,
+  "gain": -2
+ },
+ {
+  "t": 106.86666666666666,
+  "type": "crowd_cheer",
+  "dur": 1.5666666666666667,
+  "gain": -2
+ },
+ {
+  "t": 108.43333333333334,
+  "type": "crowd_cheer",
+  "dur": 1.6333333333333333,
+  "gain": -2
+ },
+ {
+  "t": 110.06666666666666,
+  "type": "pop_c"
+ },
+ {
+  "t": 110.06666666666666,
+  "type": "whoosh_short"
+ },
+ {
+  "t": 110.06666666666666,
+  "type": "crowd_cheer",
+  "dur": 1.9333333333333333,
+  "gain": -2
+ },
+ {
+  "t": 112,
+  "type": "hit"
+ },
+ {
+  "t": 112,
+  "type": "transition"
+ },
+ {
+  "t": 112,
+  "type": "crowd_cheer",
+  "dur": 3.066666666666667,
+  "gain": -2
+ }
+]
